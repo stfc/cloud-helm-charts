@@ -3575,6 +3575,20 @@ entries:
     version: 1.0.0
   stfc-cloud-openstack-cluster:
   - apiVersion: v2
+    created: "2026-12-01T15:05:53.336213295Z"
+    dependencies:
+    - name: openstack-cluster
+      repository: https://azimuth-cloud.github.io/capi-helm-charts
+      version: 0.29.3
+    description: A Helm chart to deploy a compliant K8s cluster (using CAPI) on the
+      STFC Cloud
+    digest: a7d14d60a8c4201ddc8bedf568c5af153de68076c63a5cddf04ede5b1fa82955
+    name: stfc-cloud-openstack-cluster
+    type: application
+    urls:
+    - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-openstack-cluster-1.19.0/stfc-cloud-openstack-cluster-1.19.0.tgz
+    version: 1.19.0
+  - apiVersion: v2
     created: "2026-11-18T15:29:19.792457562Z"
     dependencies:
     - name: openstack-cluster
@@ -4322,4 +4336,4 @@ entries:
     urls:
     - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-vm-1.0.0/stfc-cloud-vm-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-18T15:29:37.408299012Z"
+generated: "2026-12-01T15:05:53.337050976Z"
