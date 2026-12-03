@@ -453,6 +453,17 @@ entries:
     version: 1.6.1
   stfc-cloud-argocd:
   - apiVersion: v2
+    created: "2026-12-03T15:51:13.560633377Z"
+    dependencies:
+    - name: argo-cd
+      repository: https://argoproj.github.io/argo-helm
+      version: 10.20.4
+    digest: b6aaabd94820f9e24b3240a96fd03a1a9707fe30c66c9288be1841afa06b271e
+    name: stfc-cloud-argocd
+    urls:
+    - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-argocd-3.7.0/stfc-cloud-argocd-3.7.0.tgz
+    version: 3.7.0
+  - apiVersion: v2
     created: "2026-11-18T15:29:37.407579918Z"
     dependencies:
     - name: argo-cd
@@ -4347,4 +4358,4 @@ entries:
     urls:
     - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-vm-1.0.0/stfc-cloud-vm-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-03T14:29:25.991519645Z"
+generated: "2026-12-03T15:51:13.561326484Z"
