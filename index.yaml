@@ -2098,6 +2098,17 @@ entries:
     version: 1.0.0
   stfc-cloud-logging:
   - apiVersion: v2
+    created: "2026-12-03T14:29:25.990943636Z"
+    dependencies:
+    - name: fluent-operator
+      repository: https://fluent.github.io/helm-charts
+      version: 4.4.0
+    digest: 35a0e43264748fc9bd8c064a1307b65b82c4667ebf642dac36c48aadf8ef1c46
+    name: stfc-cloud-logging
+    urls:
+    - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-logging-2.2.1/stfc-cloud-logging-2.2.1.tgz
+    version: 2.2.1
+  - apiVersion: v2
     created: "2026-11-18T15:08:42.542793961Z"
     dependencies:
     - name: fluent-operator
@@ -4336,4 +4347,4 @@ entries:
     urls:
     - https://github.com/stfc/cloud-helm-charts/releases/download/stfc-cloud-vm-1.0.0/stfc-cloud-vm-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-01T15:05:53.337050976Z"
+generated: "2026-12-03T14:29:25.991519645Z"
