@@ -4,4 +4,4 @@ dependencies:
     repository: https://fluent.github.io/helm-charts
     version: 4.4.0
 name: stfc-cloud-logging
-version: 2.2.0
+version: 2.2.1
